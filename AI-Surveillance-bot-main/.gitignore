@@ -1,0 +1,22 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Node dependencies and build output
+**/node_modules/
+frontend/dist/
+
+# Local runtime artifacts
+evidence/
+*.log
+
+# Local environment files
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Editor/system
+.DS_Store
+Thumbs.db
